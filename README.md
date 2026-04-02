@@ -1,7 +1,7 @@
-# 🚀 Face Recognition System (SCRFD + CVLFace)
+# Face Recognition System (SCRFD + CVLFace)
 
 <p align="center">
-  <b>High-Performance Face Detection & Recognition using SCRFD + CVLFace (ONNX + OpenCV)</b>
+  <b>High-Performance Face Detection and Recognition using SCRFD and CVLFace (ONNX + OpenCV)</b>
 </p>
 
 <p align="center">
@@ -12,36 +12,30 @@
 
 ---
 
-## 🎥 Demo
+## Demo
 
-### 🔹 GIF Preview
+### GIF Preview
 
 <p align="center">
-  <img src="Video_Outputs/demo.gif" width="700">
+  <img src="https://github.com/shersingh-23/face-recognition-scrfd-cvlface/blob/main/multiface.gif" width="700">
 </p>
 
 ---
 
-### 🔹 Full Video
+## Features
 
-https://github.com/shersingh-23/face-recognition-scrfd-cvlface/assets/your-video-link.mp4
-
----
-
-## ✨ Features
-
-* 🔍 Face Detection using **SCRFD (ONNX)**
-* 🧠 Face Recognition using **CVLFace embeddings**
-* 🧾 Enrollment system (build your own dataset)
-* 🎯 Cosine similarity matching
-* 🎥 Real-time video recognition
-* 🎨 Confidence-based labeling
-* 📦 Vector database (`vector_db.pkl`)
-* ⚡ Fast inference (CPU/GPU supported)
+* Face detection using SCRFD (ONNX)
+* Face recognition using CVLFace embeddings
+* Enrollment system for building a face database
+* Cosine similarity-based matching
+* Real-time video face recognition
+* Confidence-based labeling
+* Persistent vector database (vector_db.pkl)
+* CPU and GPU support via ONNX Runtime
 
 ---
 
-## 🧱 Project Structure
+## Project Structure
 
 ```bash
 .
@@ -62,7 +56,7 @@ https://github.com/shersingh-23/face-recognition-scrfd-cvlface/assets/your-video
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ```bash
 git clone https://github.com/shersingh-23/face-recognition-scrfd-cvlface.git
@@ -73,74 +67,91 @@ pip install -r requirements.txt
 
 ---
 
-## 🧾 Step 1: Enrollment
+## Enrollment (Create Face Database)
 
 ```bash
 python enroll.py
 ```
 
-✔ Detect faces
-✔ Extract embeddings
-✔ Save database
+This step:
+
+* Detects faces using SCRFD
+* Extracts embeddings using CVLFace
+* Stores the embeddings in vector_db.pkl
 
 ---
 
-## 🖼️ Step 2: Image Recognition
+## Image Recognition
 
 ```bash
 python recognize.py
 ```
 
-✔ Shows similarity scores
-✔ Identifies person
+This step:
+
+* Detects face
+* Extracts embedding
+* Matches with database
+* Outputs best match and similarity score
 
 ---
 
-## 🎥 Step 3: Video Recognition
+## Video Recognition
 
 ```bash
 python video_recognize.py
 ```
 
-✔ Real-time recognition
-✔ Saves output video
+This step:
+
+* Processes video frame-by-frame
+* Detects and recognizes faces
+* Saves output video
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
-1. Detect face (SCRFD)
-2. Extract embedding (CVLFace)
-3. Compare with database
-4. Assign identity
-
----
-
-## 📊 Recognition Threshold
-
-| Score  | Result     |
-| ------ | ---------- |
-| > 0.80 | 🟢 Known   |
-| > 0.45 | 🟠 Similar |
-| < 0.45 | 🔴 Unknown |
+1. Face detection using SCRFD
+2. Keypoint extraction
+3. Embedding generation using CVLFace
+4. Similarity comparison with stored embeddings
+5. Identity assignment based on thresholds
 
 ---
 
-## 🛠️ Tech Stack
+## Recognition Thresholds
+
+| Similarity Score | Result  |
+| ---------------- | ------- |
+| > 0.80           | Known   |
+| 0.45 – 0.80      | Similar |
+| < 0.45           | Unknown |
+
+---
+
+## Tech Stack
 
 * Python
 * OpenCV
 * NumPy
 * ONNX Runtime
+* SCRFD
+* CVLFace
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
-* Face tracking
-* Web app
-* Webcam support
+* Face tracking integration
+* Webcam real-time recognition
+* Web application deployment
+* Model optimization
 
 ---
 
-## ⭐ Star this repo if you like it!
+## License
+
+This project is for educational and research purposes.
+
+---
