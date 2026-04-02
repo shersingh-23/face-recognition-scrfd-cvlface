@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# outputs
+Video_Outputs/
+Test_Image_Output/

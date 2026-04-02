@@ -1,0 +1,1 @@
+The **cvlface.onnx** file is larger than 100 MB, so it cannot be uploaded to GitHub due to the platform’s file size limitations.
